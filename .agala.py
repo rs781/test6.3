@@ -1,1 +1,1 @@
-a.i vana coda do list for shoping 
+"a.i vana coda do list for shoping" 
